@@ -4,7 +4,6 @@
 ![Gin Framework](https://img.shields.io/badge/Gin-Web_Framework-00ADD8?style=flat)
 ![Redis](https://img.shields.io/badge/Redis-Storage-DC382D?style=flat&logo=redis)
 ![SendGrid](https://img.shields.io/badge/SendGrid-Email_Delivery-1A82E2?style=flat&logo=twilio)
-![License](https://img.shields.io/badge/License-MIT-green?style=flat)
 
 A lightweight authentication API built in **Go** that implements **email-based One-Time Password (OTP) login**.
 
@@ -271,7 +270,7 @@ POST /auth/verify-otp
 
 ## License
 
-This project is licensed under the **MIT License**.
+A license file is not included in this repository. Contact the author before redistributing it.
 
 ---
 
